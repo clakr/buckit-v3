@@ -35,8 +35,8 @@ function RouteComponent() {
   });
 
   return (
-    <main className="grid h-svh grid-cols-2">
-      <section className="flex flex-col items-center justify-center">
+    <main className="grid min-h-svh lg:grid-cols-2">
+      <section className="flex flex-col items-center justify-center py-6">
         <div className="flex flex-col items-center gap-1 text-center">
           <h1 className="text-2xl font-bold">Create your account</h1>
           <p className="text-sm text-balance text-muted-foreground">
@@ -52,7 +52,7 @@ function RouteComponent() {
           }}
         >
           <FieldGroup className="gap-y-6">
-            <div className="flex gap-x-3">
+            <div className="flex flex-col gap-6 sm:flex-row sm:gap-x-3">
               <form.AppField name="firstName">
                 {(field) => <field.Input label="First Name" placeholder="John" required />}
               </form.AppField>
@@ -71,7 +71,7 @@ function RouteComponent() {
                 />
               )}
             </form.AppField>
-            <div className="flex gap-x-3">
+            <div className="flex flex-col gap-6 sm:flex-row sm:gap-x-3">
               <form.AppField name="password">
                 {(field) => (
                   <field.Input label="Password" type="password" placeholder="********" required />
@@ -106,7 +106,7 @@ function RouteComponent() {
           </FieldGroup>
         </form>
       </section>
-      <section className="relative isolate">
+      <section className="relative isolate max-lg:hidden">
         <img
           src={registerImage}
           alt=""
