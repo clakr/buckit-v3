@@ -65,7 +65,7 @@ export function AccountLedgerTable({ bankAccount, ledgerPage, isPending }: Props
             <TableCell>
               <DateBadge date={step.date} />
             </TableCell>
-            <TableCell className="max-w-72 whitespace-normal">
+            <TableCell className="max-w-72 min-w-48 whitespace-normal">
               <EntryLabel entry={step} />
               {step.note ? <EntryNote note={step.note} /> : null}
             </TableCell>
